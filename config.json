@@ -1,0 +1,167 @@
+{
+  "random_seed": 2026,
+  "n_virtual_subjects_primary": 30,
+  "n_abc_accepted_sets": 150,
+  "n_virtual_subjects_abc": 10,
+  "euler_dt_min": 0.1,
+  "sampling_rate_hz": 500,
+  "epoch_duration_s": 10.0,
+  "edge_trim_s": 1.0,
+  "uncertain_parameters_16": [
+    {
+      "name": "SR_max",
+      "symbol": "SR_max",
+      "nominal": 1.2,
+      "low": 0.6,
+      "high": 1.8,
+      "unit": "mg\u00b7cm\u207b\u00b2\u00b7min\u207b\u00b9"
+    },
+    {
+      "name": "Ea",
+      "symbol": "E_a",
+      "nominal": 14.2,
+      "low": 10.0,
+      "high": 25.0,
+      "unit": "kJ\u00b7mol\u207b\u00b9"
+    },
+    {
+      "name": "R_sc_dry",
+      "symbol": "R_sc,dry",
+      "nominal": 1500000.0,
+      "low": 500000.0,
+      "high": 3000000.0,
+      "unit": "\u03a9"
+    },
+    {
+      "name": "R_sc_hyd",
+      "symbol": "R_sc,hyd",
+      "nominal": 40000.0,
+      "low": 15000.0,
+      "high": 100000.0,
+      "unit": "\u03a9"
+    },
+    {
+      "name": "R_c_dry",
+      "symbol": "R_c,dry",
+      "nominal": 300000.0,
+      "low": 100000.0,
+      "high": 1000000.0,
+      "unit": "\u03a9"
+    },
+    {
+      "name": "R_d_min",
+      "symbol": "R_d,min",
+      "nominal": 12000.0,
+      "low": 4000.0,
+      "high": 30000.0,
+      "unit": "\u03a9"
+    },
+    {
+      "name": "k_acc",
+      "symbol": "k_acc",
+      "nominal": 0.15,
+      "low": 0.1,
+      "high": 0.5,
+      "unit": "cm\u00b2\u00b7mg\u207b\u00b9"
+    },
+    {
+      "name": "k_ev",
+      "symbol": "k_ev",
+      "nominal": 0.012,
+      "low": 0.005,
+      "high": 0.03,
+      "unit": "kPa\u207b\u00b9\u00b7min\u207b\u00b9"
+    },
+    {
+      "name": "k_dry",
+      "symbol": "k_dry",
+      "nominal": 0.001,
+      "low": 0.0004,
+      "high": 0.003,
+      "unit": "kPa\u207b\u00b9\u00b7min\u207b\u00b9"
+    },
+    {
+      "name": "k_adh",
+      "symbol": "k_adh",
+      "nominal": 0.004,
+      "low": 0.001,
+      "high": 0.01,
+      "unit": "cm\u00b2\u00b7mg\u207b\u00b9"
+    },
+    {
+      "name": "R_in",
+      "symbol": "R_in",
+      "nominal": 10000000.0,
+      "low": 5000000.0,
+      "high": 50000000.0,
+      "unit": "\u03a9"
+    },
+    {
+      "name": "V_cm",
+      "symbol": "V_cm",
+      "nominal": 0.01,
+      "low": 0.003,
+      "high": 0.03,
+      "unit": "V"
+    },
+    {
+      "name": "v_drift",
+      "symbol": "v_d,dry",
+      "nominal": 6.5e-05,
+      "low": 2e-05,
+      "high": 0.00022,
+      "unit": "V"
+    },
+    {
+      "name": "sigma_0",
+      "symbol": "\u03c3_0",
+      "nominal": 2e-05,
+      "low": 8e-06,
+      "high": 6e-05,
+      "unit": "V"
+    },
+    {
+      "name": "c_dry",
+      "symbol": "c_dry",
+      "nominal": 1.5,
+      "low": 0.8,
+      "high": 3.0,
+      "unit": "\u2014"
+    },
+    {
+      "name": "c_agcl",
+      "symbol": "c_AgCl",
+      "nominal": 1.0,
+      "low": 0.5,
+      "high": 2.0,
+      "unit": "\u2014"
+    }
+  ],
+  "fixed_constants": {
+    "T_sk0": 33.0,
+    "tau_sk": 10.0,
+    "tau_sr": 8.0,
+    "HR_0": 72.0,
+    "h_0": 0.07,
+    "k_abs": 0.01,
+    "R_s": 500.0,
+    "R_int_agcl": 1500.0,
+    "C_int_agcl": 5e-06,
+    "alpha_int_agcl": 0.85,
+    "R_c_dry_hyd": 4500.0,
+    "C_int_dry": 8.5e-09,
+    "alpha_int_dry": 0.9,
+    "C_sc_dry": 1.45e-09,
+    "C_sc_hyd": 1.65e-07,
+    "alpha_sc": 0.92,
+    "SR_half": 1.45,
+    "h_gel0": 0.94,
+    "gel_dry_pow": 0.35,
+    "C_in": 1e-11,
+    "CMRR_dB": 90.0,
+    "I_d": 1.7e-09,
+    "m_mismatch": 0.15,
+    "kappa_ex": 12.0,
+    "Z_ref": 50000.0
+  }
+}
